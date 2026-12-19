@@ -52,7 +52,7 @@ dependencies {
 	implementation group: 'com.fasterxml.jackson.dataformat', name: 'jackson-dataformat-xml', version: '3.2.4'
 	implementation group: 'javax.activation', name: 'activation', version: '1.1.1'
 	
-	implementation name: "Centuria"
+	implementation name: "centuria"
 	implementation name: "connective-http"
 }
 
@@ -109,7 +109,7 @@ task moduledata () {
 				continue;
 				
 		    String outFileNm = arti.name + (arti.getClassifier() != null && !arti.getClassifier().isEmpty() ? "-" + arti.getClassifier() : "")
-		    if (outFileNm.equals("Centuria") || new File("emulibs", outFileNm + ".jar").exists())
+		    if (outFileNm.equals("centuria") || new File("emulibs", outFileNm + ".jar").exists())
 		    	continue;
 			copy {			    
 				from arti.file
