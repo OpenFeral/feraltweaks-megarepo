@@ -1,4 +1,7 @@
 # Blobs
-buildlibs/coreclr
-buildlibs/doorstop
-buildlibs/funchook
+buildlibs/win64/coreclr
+buildlibs/win64/doorstop
+buildlibs/win64/funchook
+buildlibs/osx/coreclr
+buildlibs/osx/doorstop
+buildlibs/osx/funchook
