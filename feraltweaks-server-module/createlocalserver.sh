@@ -25,8 +25,7 @@ function exitmeth() {
 function execute() {
     chmod +x gradlew
     mkdir deps
-    ./polytool restore || return $?
-    ./polytool build artifacts || return $?
+    ./polytool restore build artifacts || return $?
     if [ ! -d "$dir/server" ]; then
         mkdir "$dir/server"
     fi
