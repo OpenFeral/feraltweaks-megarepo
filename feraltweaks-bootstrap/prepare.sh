@@ -67,6 +67,7 @@ cp -rfv ../buildlibs/doorstop/osx/. buildlibs/osx/doorstop
 cp -rfv ../buildlibs/funchook/osx/. buildlibs/osx/funchook
 
 # Copy these blobs to run (win64 only)
+mkdir -p run
 cp -rfv buildlibs/win64/coreclr/. run/CoreCLR
 cp -rfv buildlibs/win64/funchook/. run/.
 cp -rfv buildlibs/win64/doorstop/. run/.
